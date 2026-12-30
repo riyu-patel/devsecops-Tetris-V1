@@ -48,8 +48,8 @@ resource "aws_eks_cluster" "example" {
   ]
 }
 
-resource "aws_iam_role" "example1" {
-  name = "eks-node-group-cloud"
+resource "aws_iam_role" "example" {
+  name = "eks-cluster-cloud-new"
 
   assume_role_policy = jsonencode({
     Statement = [{
